@@ -1,81 +1,90 @@
-![Banner](https://capsule-render.vercel.app/api?type=waving&color=0:ffba08,100:ff8800&height=230&section=header&text=Muhammad%20Hassan&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38)
+<h1 align="left">Muhammad Hassan</h1>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=700&color=FFA500&center=true&vCenter=true&width=700&lines=Software+Engineer+from+FAST+NUCES;C%2B%2B+%7C+Java+%7C+Python+Developer;UI%2FUX+Designer+%7C+Graphic+Artist;Always+Learning+Always+Building" />
-</p>
+**Software engineer building AI products, multi-tenant SaaS platforms and automation.**
+Lahore, Pakistan · Working remotely with teams in the US, UK and Canada
 
----
-
-## 🌐 Connect With Me
-
-📧 Email: **hassannawab898@gmail.com**  
-🔗 LinkedIn: https://www.linkedin.com/in/muhammad-hassan-6b289426a/  
-🎨 Behance: https://www.behance.net/muhammadhassan501  
+<a href="https://muhammadhassan05.github.io/HassanDev/"><img src="https://img.shields.io/badge/Portfolio-111111?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+<a href="https://muhammadhassan05.github.io/HassanDev/docs/Muhammad-Hassan-Resume.pdf"><img src="https://img.shields.io/badge/Resume-111111?style=flat-square&logo=readdotcv&logoColor=white" alt="Resume"/></a>
+<a href="https://www.linkedin.com/in/muhammad-hassan-6b289426a/"><img src="https://img.shields.io/badge/LinkedIn-111111?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:hassannawab898@gmail.com"><img src="https://img.shields.io/badge/Email-111111?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://calendly.com/hassannawab898/30min"><img src="https://img.shields.io/badge/Book_a_call-111111?style=flat-square&logo=calendly&logoColor=white" alt="Calendly"/></a>
 
 ---
 
-## 🌟 Quick Intro
+### About
 
-I'm **Muhammad Hassan**, a Software Engineering student at **FAST NUCES Lahore**.  
-I love building clean, creative, and useful digital experiences through:
+I've spent the last 2+ years shipping production software: SaaS platforms, AI features and the automation that connects them. I work across the stack, but most of my time goes into the parts that are easy to get wrong: tenant isolation, third-party integrations, voice and LLM workflows, and the QA that keeps all of it from breaking in production.
 
-✨ Software & Application Development  
-🎮 Game Development  
-🎨 UI/UX & Graphic Design  
-🧠 Problem Solving & DSA  
+Final-year BS Software Engineering at FAST-NUCES Lahore (2027).
 
----
+### Currently
 
-# 🛠️ Skills & Tools  
+- **QA & AI Automation Developer at [Yetti.ai](https://yetti.ai)**, a live multi-tenant booking SaaS (Next.js, Supabase)
+- **Co-founder of [flatterlab.tech](https://flatterlab.tech)**, a free resume builder and activities platform for students
+- Taking on a small number of freelance builds in AI automation and full-stack product work
 
-### 💬 Programming Languages  
-<p>
-  <img src="https://img.shields.io/badge/C-ffa600?style=for-the-badge&logo=c&logoColor=000000" />
-  <img src="https://img.shields.io/badge/C++-ff9d00?style=for-the-badge&logo=cplusplus&logoColor=000000" />
-  <img src="https://img.shields.io/badge/Java-ff7b00?style=for-the-badge&logo=openjdk&logoColor=000000" />
-  <img src="https://img.shields.io/badge/Python-ffb703?style=for-the-badge&logo=python&logoColor=000000" />
-  <img src="https://img.shields.io/badge/HTML5-ff6500?style=for-the-badge&logo=html5&logoColor=000000" />
-  <img src="https://img.shields.io/badge/CSS3-fca311?style=for-the-badge&logo=css3&logoColor=000000" />
-  <img src="https://img.shields.io/badge/Assembly-6E4C13?style=for-the-badge" />
-</p>
+### Selected work
 
----
+**[Yetti.ai](https://muhammadhassan05.github.io/HassanDev/case-studies/yetti-ai/)** · Multi-tenant booking SaaS
+Ran QA audits across 5 modules and documented 30+ bugs. Found and fixed a critical security issue. Built Vapi.ai voice agents and OTA integrations with GetYourGuide, Viator and Bokun, and redesigned the Captain module.
+`Next.js` `Supabase` `Vapi.ai` `TypeScript`
 
-### 🎨 Designing Tools  
-<p>
-  <img src="https://img.shields.io/badge/Figma-ff8800?style=for-the-badge&logo=figma&logoColor=000000" />
-  <img src="https://img.shields.io/badge/Canva-ffb703?style=for-the-badge&logo=canva&logoColor=000000" />
-  <img src="https://img.shields.io/badge/Photoshop-ffa600?style=for-the-badge&logo=adobephotoshop&logoColor=000000" />
-</p>
+**[TalentMiner](https://muhammadhassan05.github.io/HassanDev/case-studies/talentminer/)** · AI resume screening · [code](https://github.com/MuhammadZaighamAsif/TalentMiner)
+Extracts skills from resumes, matches them against job descriptions and ranks candidates.
+`TypeScript` `Python` `Flask` `NLTK`
 
----
+**[flatterlab.tech](https://muhammadhassan05.github.io/HassanDev/case-studies/flatterlab/)** · Student platform, co-founded
+Resume builder and extracurricular discovery for students, built and shipped end to end.
+`Next.js` `Framer Motion` `Vercel`
 
-### 🎮 Game & App Development  
-<p>
-  <img src="https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=ffba08" />
-  <img src="https://img.shields.io/badge/Java%20Swing-ff8800?style=for-the-badge&logo=oracle&logoColor=000000" />
-</p>
+**AI Text Detection API**
+Sentence-level AI-likelihood scoring for PDF and DOCX files using a fine-tuned DeBERTa-v3 model.
+`Python` `Transformers` `DeBERTa-v3`
 
----
+**[City-Pulse](https://github.com/Zain485576/City-Pulse)** · Civic issue reporting
+GPS-based reporting with upvoting and an admin tracking dashboard.
+`React` `Node.js` `Supabase` `PostGIS`
 
-# 🔥 Featured Projects  
-<p>
-  <img src="https://img.shields.io/badge/Java%20Swing-Softec%20Management%20System-ff9e00?style=for-the-badge&logoColor=000000" />
-  <img src="https://img.shields.io/badge/C%2B%2B-Cricket%20Scoring%20App-ff6d00?style=for-the-badge&logoColor=000000" />
-  <img src="https://img.shields.io/badge/HTML%2FCSS-Web%20Landing%20Page-ffaa00?style=for-the-badge&logoColor=000000" />
-  <img src="https://img.shields.io/badge/Python-Automation%20Scripts-ffb703?style=for-the-badge&logoColor=000000" />
-</p>
+<details>
+<summary><b>More projects</b></summary>
+<br>
 
----
+| Project | Summary |
+|---|---|
+| Pikzels | AI generation of YouTube thumbnails and titles |
+| Dogra Technologies | AI products, including a dynamic pricing engine for restaurants |
+| WriteWisely AI | AI writing assistant |
+| VTEST | Web platform for AI-driven software testing |
+| OnePlace Canada | Study and immigration portal with automated course recommendations |
+| ReDish CRM | CRM with API integrations and AI automation |
+| Cattle Exchange | Stabilization and ongoing development of a live marketplace |
+| JAIB | 8-screen React Native expense tracker, coming to Google Play |
+| Drone detection research | CNN vs transformer comparison (YOLO vs RT-DETR) |
 
-## ⚡ Animated Commit Snake  
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" />
-</p>
+Full write-ups on my [portfolio](https://muhammadhassan05.github.io/HassanDev/).
 
----
+</details>
 
-## 🚀 Let’s Build Something Great  
-Always open for collaborations, ideas, and creative projects!  
-If you have something in mind — let’s make it real.  
-🔥💡  
+### Stack
+
+| | |
+|---|---|
+| **Languages** | TypeScript, JavaScript, Python, Java, C++ |
+| **Frontend** | React, Next.js, Tailwind CSS, Framer Motion, React Native (Expo) |
+| **Backend** | Node.js, Express, Flask, Laravel, REST APIs |
+| **Data** | PostgreSQL, Supabase, MySQL, MongoDB, Firebase, SQLite |
+| **AI & automation** | LLM integrations, Vapi.ai voice agents, n8n, Zapier, NLTK, Transformers |
+| **Quality & delivery** | E2E, functional and regression testing, Git, CI/CD, Vercel, Postman |
+
+### How I work
+
+- **Ship small, verify everything.** Production bugs cost more than slow PRs.
+- **Security is part of the feature.** Tenant isolation and auth get reviewed, not assumed.
+- **Automate the second time.** If a task repeats, it becomes a script, a workflow or an agent.
+- **Write it down.** Clear bug reports, READMEs and handover notes are part of the job.
+
+### Get in touch
+
+Open to remote roles, contract work and interesting AI or SaaS problems.
+The fastest way to reach me is [email](mailto:hassannawab898@gmail.com) or a [30-minute call](https://calendly.com/hassannawab898/30min).
+Design, web and Shopify work lives in my [Studio portfolio](https://muhammadhassan05.github.io/HassanDev/studio/) and on [Behance](https://www.behance.net/muhammadhassan501).
