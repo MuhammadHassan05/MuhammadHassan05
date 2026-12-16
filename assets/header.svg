@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-label="Muhammad Hassan, software engineer">
+<style>
+.bg{fill:#F9F9F6}.ink{fill:#1C1B1A}.mute{fill:#6B6762}.line{stroke:#E4E1DB}.acc{fill:#7A1E2E}.accs{stroke:#7A1E2E}.card{fill:#FFFFFF}.cardl{stroke:#E4E1DB}.chip{fill:#F1EFEA}
+text{font-family:Inter,"Segoe UI",-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif}
+.mono{font-family:"JetBrains Mono","SFMono-Regular",Consolas,Menlo,monospace}
+@media (prefers-color-scheme:dark){.bg{fill:#141414}.ink{fill:#F2EFE8}.mute{fill:#9E9992}.line{stroke:#2C2A28}.acc{fill:#C2485E}.accs{stroke:#C2485E}.card{fill:#1C1B1A}.cardl{stroke:#2C2A28}.chip{fill:#232220}}
+</style>
+<rect class="bg" width="1200" height="560" rx="20"/>
+<text x="60" y="62" class="ink" font-size="18" font-weight="600">Muhammad Hassan</text>
+<text x="1140" y="62" class="mute" font-size="15" text-anchor="end">Engineering  ·  Studio  ·  Case studies</text>
+<line x1="60" y1="86" x2="1140" y2="86" class="line" stroke-width="1"/>
+<circle cx="66" cy="128" r="5" class="acc"><animate attributeName="opacity" values="1;0.3;1" dur="2.4s" repeatCount="indefinite"/></circle>
+<text x="80" y="133" class="mute" font-size="14" letter-spacing="0.5">Available for remote roles and contract work</text>
+<text x="56" y="232" class="ink" font-size="96" font-weight="700" letter-spacing="-3">Muhammad Hassan</text>
+<text x="60" y="292" class="ink" font-size="26" font-weight="500">Software engineer building AI products, full-stack platforms and automation.</text>
+<text x="60" y="328" class="mute" font-size="18">Final year, BS Software Engineering at FAST-NUCES. Lahore, working remotely with teams in the US, UK and Canada.</text>
+<line x1="60" y1="378" x2="1140" y2="378" class="line" stroke-width="1"/>
+<g font-weight="700" font-size="58" letter-spacing="-2" class="ink">
+<text x="60" y="458">2+</text><text x="330" y="458">37+</text><text x="600" y="458">100+</text><text x="870" y="458">40K+</text>
+</g>
+<g font-size="15" class="mute">
+<text x="60" y="488">years shipping production</text><text x="60" y="508">SaaS and web platforms</text>
+<text x="330" y="488">operators on the live SaaS</text><text x="330" y="508">I test and build for</text>
+<text x="600" y="488">resumes screened</text><text x="600" y="508">by TalentMiner</text>
+<text x="870" y="488">Google search impressions</text><text x="870" y="508">for flatterlab</text>
+</g>
+<rect x="60" y="532" width="64" height="4" rx="2" class="acc"/>
+</svg>

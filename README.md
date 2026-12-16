@@ -1,90 +1,100 @@
-<h1 align="left">Muhammad Hassan</h1>
+<a href="https://muhammadhassan05.github.io/HassanDev/">
+  <img src="assets/header.svg" width="100%" alt="Muhammad Hassan · Software engineer building AI products, full-stack platforms and automation"/>
+</a>
 
-**Software engineer building AI products, multi-tenant SaaS platforms and automation.**
-Lahore, Pakistan · Working remotely with teams in the US, UK and Canada
+<p>
+  <a href="https://muhammadhassan05.github.io/HassanDev/#case-studies"><img src="https://img.shields.io/badge/View_case_studies-7A1E2E?style=for-the-badge" alt="View case studies"/></a>
+  <a href="https://muhammadhassan05.github.io/HassanDev/docs/Muhammad-Hassan-Resume.pdf"><img src="https://img.shields.io/badge/Download_resume-1C1B1A?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Download resume"/></a>
+  <a href="https://calendly.com/hassannawab898/30min"><img src="https://img.shields.io/badge/Book_a_30_min_call-1C1B1A?style=for-the-badge&logo=calendly&logoColor=white" alt="Book a call"/></a>
+  <a href="https://www.linkedin.com/in/muhammad-hassan-6b289426a/"><img src="https://img.shields.io/badge/LinkedIn-1C1B1A?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.behance.net/muhammadhassan501"><img src="https://img.shields.io/badge/Behance-1C1B1A?style=for-the-badge&logo=behance&logoColor=white" alt="Behance"/></a>
+</p>
 
-<a href="https://muhammadhassan05.github.io/HassanDev/"><img src="https://img.shields.io/badge/Portfolio-111111?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-<a href="https://muhammadhassan05.github.io/HassanDev/docs/Muhammad-Hassan-Resume.pdf"><img src="https://img.shields.io/badge/Resume-111111?style=flat-square&logo=readdotcv&logoColor=white" alt="Resume"/></a>
-<a href="https://www.linkedin.com/in/muhammad-hassan-6b289426a/"><img src="https://img.shields.io/badge/LinkedIn-111111?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:hassannawab898@gmail.com"><img src="https://img.shields.io/badge/Email-111111?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://calendly.com/hassannawab898/30min"><img src="https://img.shields.io/badge/Book_a_call-111111?style=flat-square&logo=calendly&logoColor=white" alt="Calendly"/></a>
+<br/>
 
----
+<img src="assets/h-case.svg" width="100%" alt="Selected case studies"/>
 
-### About
+<table>
+  <tr>
+    <td width="50%"><a href="https://muhammadhassan05.github.io/HassanDev/case-studies/yetti-ai/"><img src="assets/case-yetti.svg" width="100%" alt="Yetti.ai case study"/></a></td>
+    <td width="50%"><a href="https://muhammadhassan05.github.io/HassanDev/case-studies/talentminer/"><img src="assets/case-talentminer.svg" width="100%" alt="TalentMiner case study"/></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://muhammadhassan05.github.io/HassanDev/case-studies/flatterlab/"><img src="assets/case-flatterlab.svg" width="100%" alt="flatterlab.tech case study"/></a></td>
+    <td width="50%"><a href="https://muhammadhassan05.github.io/HassanDev/case-studies/"><img src="assets/case-more.svg" width="100%" alt="All case studies"/></a></td>
+  </tr>
+</table>
 
-I've spent the last 2+ years shipping production software: SaaS platforms, AI features and the automation that connects them. I work across the stack, but most of my time goes into the parts that are easy to get wrong: tenant isolation, third-party integrations, voice and LLM workflows, and the QA that keeps all of it from breaking in production.
+<img src="assets/h-projects.svg" width="100%" alt="Things I have engineered"/>
 
-Final-year BS Software Engineering at FAST-NUCES Lahore (2027).
+**AI & Automation**
 
-### Currently
+| Project | What it does | Stack |
+|---|---|---|
+| [**Pikzels**](https://pikzels.com) | AI platform that generates YouTube thumbnails and titles | `SaaS` `AI generation` |
+| **Dogra Technologies** | AI products, including a dynamic pricing engine for restaurants | `AI` `Pricing` |
+| **WriteWisely AI** | AI writing and content assistance platform | `SaaS` `LLM` |
+| **AI Text Detection API** | Sentence-level AI-likelihood scores for PDF/DOCX from a fine-tuned DeBERTa-v3 model | `Python` `DeBERTa-v3` `REST` |
 
-- **QA & AI Automation Developer at [Yetti.ai](https://yetti.ai)**, a live multi-tenant booking SaaS (Next.js, Supabase)
-- **Co-founder of [flatterlab.tech](https://flatterlab.tech)**, a free resume builder and activities platform for students
-- Taking on a small number of freelance builds in AI automation and full-stack product work
+**Web platforms & SaaS**
 
-### Selected work
+| Project | What it does | Stack |
+|---|---|---|
+| [**VTEST**](https://www.vtestcorp.com/) | Web platform for AI-driven software testing and agentic QA | `Client` `AI testing` |
+| [**OnePlace Canada**](https://www.oneplace.ca/) | Study and immigration portal with automated course recommendations | `Client` `Portal` |
+| **ReDish CRM** | CRM with API integrations and AI-powered automation | `CRM` `API` `AI` |
+| [**City-Pulse**](https://github.com/Zain485576/City-Pulse) | GPS-based civic issue reporting with real-time upvoting and admin tracking | `React` `Node.js` `PostGIS` |
+| **Cattle Exchange** | Stabilization and ongoing development of a live marketplace | `Full-stack` |
 
-**[Yetti.ai](https://muhammadhassan05.github.io/HassanDev/case-studies/yetti-ai/)** · Multi-tenant booking SaaS
-Ran QA audits across 5 modules and documented 30+ bugs. Found and fixed a critical security issue. Built Vapi.ai voice agents and OTA integrations with GetYourGuide, Viator and Bokun, and redesigned the Captain module.
-`Next.js` `Supabase` `Vapi.ai` `TypeScript`
+**Mobile & research**
 
-**[TalentMiner](https://muhammadhassan05.github.io/HassanDev/case-studies/talentminer/)** · AI resume screening · [code](https://github.com/MuhammadZaighamAsif/TalentMiner)
-Extracts skills from resumes, matches them against job descriptions and ranks candidates.
-`TypeScript` `Python` `Flask` `NLTK`
+| Project | What it does | Stack |
+|---|---|---|
+| **JAIB Expense Tracker** | 8-screen expense tracker with analytics, budgets and local-first storage. Coming to Google Play | `React Native` `Expo` `TS` |
+| **Drone detection study** | CNN vs transformer comparison for drone detection, written up in LaTeX | `YOLO` `RT-DETR` |
 
-**[flatterlab.tech](https://muhammadhassan05.github.io/HassanDev/case-studies/flatterlab/)** · Student platform, co-founded
-Resume builder and extracurricular discovery for students, built and shipped end to end.
-`Next.js` `Framer Motion` `Vercel`
+<br/>
 
-**AI Text Detection API**
-Sentence-level AI-likelihood scoring for PDF and DOCX files using a fine-tuned DeBERTa-v3 model.
-`Python` `Transformers` `DeBERTa-v3`
+<img src="assets/h-experience.svg" width="100%" alt="Engineering experience"/>
 
-**[City-Pulse](https://github.com/Zain485576/City-Pulse)** · Civic issue reporting
-GPS-based reporting with upvoting and an admin tracking dashboard.
-`React` `Node.js` `Supabase` `PostGIS`
+#### QA & AI Automation Developer · [Yetti.ai](https://yetti.ai)
+<sub>JUN 2026 TO NOW · LIVE MULTI-TENANT BOOKING SAAS · NEXT.JS / SUPABASE</sub>
 
-<details>
-<summary><b>More projects</b></summary>
-<br>
+- Ran full QA audits across 5 core modules (Captain, Dashboard, CRM, Booking, Widgets) and documented 30+ structured bugs on a SaaS serving 37+ operators
+- Identified and resolved a critical security vulnerability in the shared production repository
+- Built AI features with Vapi.ai voice agents and OTA integrations (GetYourGuide, Viator, Bokun)
+- Led the full UI redesign of the Captain module with Claude Code, shipped to production
 
-| Project | Summary |
-|---|---|
-| Pikzels | AI generation of YouTube thumbnails and titles |
-| Dogra Technologies | AI products, including a dynamic pricing engine for restaurants |
-| WriteWisely AI | AI writing assistant |
-| VTEST | Web platform for AI-driven software testing |
-| OnePlace Canada | Study and immigration portal with automated course recommendations |
-| ReDish CRM | CRM with API integrations and AI automation |
-| Cattle Exchange | Stabilization and ongoing development of a live marketplace |
-| JAIB | 8-screen React Native expense tracker, coming to Google Play |
-| Drone detection research | CNN vs transformer comparison (YOLO vs RT-DETR) |
+#### Co-founder · [flatterlab.tech](https://flatterlab.tech)
+<sub>NEXT.JS · FRAMER MOTION · VERCEL · 40K+ SEARCH IMPRESSIONS IN 4 MONTHS</sub>
 
-Full write-ups on my [portfolio](https://muhammadhassan05.github.io/HassanDev/).
+> Freelance web, Shopify and design work lives in my **[Studio portfolio →](https://muhammadhassan05.github.io/HassanDev/studio/)**
 
-</details>
+<br/>
 
-### Stack
+<a href="https://muhammadhassan05.github.io/HassanDev/">
+  <img src="assets/terminal.svg" width="100%" alt="Terminal: whoami, focus, sudo hire hassan"/>
+</a>
+
+<br/><br/>
+
+<img src="assets/h-toolkit.svg" width="100%" alt="Engineering toolkit"/>
+<img src="assets/toolkit.svg" width="100%" alt="Frontend, backend, data, AI, QA and design tools"/>
+
+<br/>
+
+<img src="assets/h-education.svg" width="100%" alt="Degree, leadership and certifications"/>
 
 | | |
 |---|---|
-| **Languages** | TypeScript, JavaScript, Python, Java, C++ |
-| **Frontend** | React, Next.js, Tailwind CSS, Framer Motion, React Native (Expo) |
-| **Backend** | Node.js, Express, Flask, Laravel, REST APIs |
-| **Data** | PostgreSQL, Supabase, MySQL, MongoDB, Firebase, SQLite |
-| **AI & automation** | LLM integrations, Vapi.ai voice agents, n8n, Zapier, NLTK, Transformers |
-| **Quality & delivery** | E2E, functional and regression testing, Git, CI/CD, Vercel, Postman |
+| **BS Software Engineering** · FAST-NUCES Lahore | Final year, expected 2027. Algorithms, OOP, neural networks, distributed computing, information security, deep learning |
+| **Social Media Manager, FAST Lahore** | Youth International Conclave · Sep 2026 |
+| **SOFTEC'26** · App Development | FAST-NUCES Lahore |
+| **NaSCon'25** · National Solutions Convention | FAST-NUCES Islamabad · Apr 2025 |
+| **Google IT Automation with Python** | Coursera / Google |
 
-### How I work
+<br/>
 
-- **Ship small, verify everything.** Production bugs cost more than slow PRs.
-- **Security is part of the feature.** Tenant isolation and auth get reviewed, not assumed.
-- **Automate the second time.** If a task repeats, it becomes a script, a workflow or an agent.
-- **Write it down.** Clear bug reports, READMEs and handover notes are part of the job.
-
-### Get in touch
-
-Open to remote roles, contract work and interesting AI or SaaS problems.
-The fastest way to reach me is [email](mailto:hassannawab898@gmail.com) or a [30-minute call](https://calendly.com/hassannawab898/30min).
-Design, web and Shopify work lives in my [Studio portfolio](https://muhammadhassan05.github.io/HassanDev/studio/) and on [Behance](https://www.behance.net/muhammadhassan501).
+<a href="mailto:hassannawab898@gmail.com">
+  <img src="assets/cta.svg" width="100%" alt="Let's build something. hassannawab898@gmail.com"/>
+</a>

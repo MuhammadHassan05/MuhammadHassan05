@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="380" viewBox="0 0 560 380" role="img" aria-label="All case studies">
+<style>
+.bg{fill:#F9F9F6}.ink{fill:#1C1B1A}.mute{fill:#6B6762}.line{stroke:#E4E1DB}.acc{fill:#7A1E2E}.accs{stroke:#7A1E2E}.card{fill:#FFFFFF}.cardl{stroke:#E4E1DB}.chip{fill:#F1EFEA}
+text{font-family:Inter,"Segoe UI",-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif}
+.mono{font-family:"JetBrains Mono","SFMono-Regular",Consolas,Menlo,monospace}
+@media (prefers-color-scheme:dark){.bg{fill:#141414}.ink{fill:#F2EFE8}.mute{fill:#9E9992}.line{stroke:#2C2A28}.acc{fill:#C2485E}.accs{stroke:#C2485E}.card{fill:#1C1B1A}.cardl{stroke:#2C2A28}.chip{fill:#232220}}
+</style>
+
+<rect x="1" y="1" width="558" height="378" rx="18" class="acc"/>
+<text x="40" y="70" font-size="13" font-weight="600" letter-spacing="1.2" fill="#F6E9EC" opacity=".85">CASE STUDIES · PORTFOLIO</text>
+<text x="40" y="150" font-size="40" font-weight="700" letter-spacing="-1.2" fill="#FFFFFF">Problem, approach,</text>
+<text x="40" y="198" font-size="40" font-weight="700" letter-spacing="-1.2" fill="#FFFFFF">outcome.</text>
+<text x="40" y="244" font-size="16" fill="#F6E9EC" opacity=".9">Full write-ups for each project, plus 11 more</text>
+<text x="40" y="266" font-size="16" fill="#F6E9EC" opacity=".9">builds across AI, SaaS, mobile and research.</text>
+<rect x="40" y="300" width="214" height="46" rx="23" fill="#FFFFFF"/>
+<text x="147" y="329" font-size="16" font-weight="600" text-anchor="middle" class="acc">Read case studies  →</text>
+</svg>

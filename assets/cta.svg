@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Let's build something">
+<style>
+.bg{fill:#F9F9F6}.ink{fill:#1C1B1A}.mute{fill:#6B6762}.line{stroke:#E4E1DB}.acc{fill:#7A1E2E}.accs{stroke:#7A1E2E}.card{fill:#FFFFFF}.cardl{stroke:#E4E1DB}.chip{fill:#F1EFEA}
+text{font-family:Inter,"Segoe UI",-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif}
+.mono{font-family:"JetBrains Mono","SFMono-Regular",Consolas,Menlo,monospace}
+@media (prefers-color-scheme:dark){.bg{fill:#141414}.ink{fill:#F2EFE8}.mute{fill:#9E9992}.line{stroke:#2C2A28}.acc{fill:#C2485E}.accs{stroke:#C2485E}.card{fill:#1C1B1A}.cardl{stroke:#2C2A28}.chip{fill:#232220}}
+</style>
+
+<rect class="bg" width="1200" height="300" rx="20"/>
+<text x="60" y="120" class="ink" font-size="64" font-weight="700" letter-spacing="-2">Let’s build something.</text>
+<text x="60" y="172" class="acc" font-size="26" font-weight="500">hassannawab898@gmail.com</text>
+<line x1="60" y1="210" x2="1140" y2="210" class="line"/>
+<text x="60" y="252" class="mute" font-size="15">© 2026 Muhammad Hassan</text>
+<text x="1140" y="252" class="mute" font-size="15" text-anchor="end">Lahore, Pakistan · Remote EST/GMT</text>
+</svg>
